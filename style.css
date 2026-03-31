@@ -1,0 +1,274 @@
+:root {
+  --fundo: #0d0d0d;
+  --fundo-secundario: #171717;
+  --destaque: #00ff88;
+  --texto: #ffffff;
+  --texto-suave: #c6c6c6;
+  --borda: rgba(255,255,255,0.09);
+  --sombra: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #0d0d0d 0%, #101313 100%);
+  color: var(--texto);
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(13, 13, 13, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--borda);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+}
+
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  color: var(--destaque);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+  color: var(--destaque);
+}
+
+.hero,
+.pagina-interna {
+  padding: 56px 0 70px;
+}
+
+.hero-grid,
+.persona-grid,
+.contato-grid,
+.cards-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.hero h1,
+.cabecalho-pagina h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 0.95;
+  margin: 14px 0 18px;
+}
+
+.tag {
+  display: inline-block;
+  background: rgba(0, 255, 136, 0.12);
+  color: var(--destaque);
+  border: 1px solid rgba(0, 255, 136, 0.28);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.hero-texto,
+.cabecalho-pagina p,
+.card p,
+.box-info p,
+.bloco-texto p,
+.produto-info p {
+  color: var(--texto-suave);
+}
+
+.acoes {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.btn {
+  padding: 14px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-principal {
+  background: var(--destaque);
+  color: #09120d;
+  box-shadow: 0 10px 24px rgba(0, 255, 136, 0.18);
+}
+
+.btn-secundario {
+  border: 1px solid var(--borda);
+  color: var(--texto);
+  background: rgba(255,255,255,0.03);
+}
+
+.hero-imagem-card,
+.card,
+.box-info,
+.produto-card,
+.bloco-texto {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--borda);
+  border-radius: 24px;
+  box-shadow: var(--sombra);
+}
+
+.hero-imagem-card {
+  padding: 18px;
+}
+
+.hero-imagem {
+  border-radius: 18px;
+  object-fit: cover;
+  max-height: 540px;
+}
+
+.destaques {
+  padding-bottom: 20px;
+}
+
+.cards-3,
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card,
+.box-info,
+.bloco-texto {
+  padding: 26px;
+}
+
+.card h2,
+.bloco-texto h2,
+.box-info h3,
+.produto-info h2 {
+  margin-bottom: 10px;
+}
+
+.lista {
+  margin-top: 16px;
+  padding-left: 18px;
+  color: var(--texto-suave);
+}
+
+.cabecalho-pagina {
+  margin-bottom: 28px;
+}
+
+.produto-card {
+  overflow: hidden;
+}
+
+.produto-card img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.produto-info {
+  padding: 18px;
+}
+
+.produto-info strong {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--destaque);
+  font-size: 1.1rem;
+}
+
+.rodape {
+  border-top: 1px solid var(--borda);
+  padding: 24px 0;
+  background: #0b0b0b;
+}
+
+.rodape-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.rodape a {
+  color: var(--destaque);
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .persona-grid,
+  .contato-grid,
+  .cards-2,
+  .cards-3,
+  .produtos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .menu {
+    gap: 12px;
+  }
+
+  .hero,
+  .pagina-interna {
+    padding: 42px 0 54px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
